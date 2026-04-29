@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+xgboost
+lightgbm
+optuna
+shap
+fastapi
+uvicorn
+pydantic
+joblib
+pyarrow
+fastparquet
+matplotlib
+seaborn
+jupyter

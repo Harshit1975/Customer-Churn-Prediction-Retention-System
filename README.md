@@ -65,6 +65,8 @@ Customer-Churn-Prediction/
 * Python 3.10+
 * Node.js 18+
 
+<img width="1144" height="869" alt="Screenshot 2026-04-29 192924" src="https://github.com/user-attachments/assets/243dbc82-cdae-4907-aa81-f920e5140ef6" />
+
 ### Step-by-Step Setup
 
 1. **Clone the repo & Setup Python Environment**
@@ -128,3 +130,14 @@ git branch -M main
 git remote add origin https://github.com/YOUR_USERNAME/Customer-Churn-Prediction.git
 git push -u origin main
 ```
+
+<img width="858" height="360" alt="Screenshot 2026-04-29 192931" src="https://github.com/user-attachments/assets/b54316cb-b2b1-4ff2-ae6b-95ef3504766f" />
+
+
+<img width="859" height="583" alt="Screenshot 2026-04-29 192949" src="https://github.com/user-attachments/assets/1d2d9fd6-0b04-4f60-95e9-2c22179f780a" />
+
+
+<img width="1448" height="748" alt="Screenshot 2026-04-29 193652" src="https://github.com/user-attachments/assets/fa79e14d-8f4d-4365-9d15-664306311e0a" />
+
+
+

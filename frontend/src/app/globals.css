@@ -1,0 +1,9 @@
+@import "tailwindcss";
+
+.dark-override { 
+  filter: invert(0.92) hue-rotate(180deg); 
+  background-color: #0f172a; 
+}
+.dark-override img, .dark-override svg { 
+  filter: invert(1) hue-rotate(180deg); 
+}
